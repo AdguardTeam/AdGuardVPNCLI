@@ -142,7 +142,7 @@ Run `adguardvpn-cli [command]` to use the VPN service. Below are the available c
 
 Each subcommand has its own set of options. Run `adguardvpn-cli [command] --help` to see the list of available options.
 
-## Log in and log out
+#### Log in and log out
 
 To log in or create an account, type:
 
